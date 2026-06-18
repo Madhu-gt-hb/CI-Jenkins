@@ -12,7 +12,7 @@ pipeline {
     Stages {
         stage('Fetch Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/IfeanyiSam/vprofile-project.git'
+                git branch: 'main', url: 'https://github.com/Madhu-gt-hb/CI-Jenkins.git'
             }
         }
         
